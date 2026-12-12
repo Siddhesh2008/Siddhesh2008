@@ -57,15 +57,7 @@
 
 ---
 
-#  <img src="https://cdn3.emoji.gg/emojis/46530-book.gif" width="30" alt="wave"> Currently Learning
 
-```text
-🐍 Python           ████████░░ 80%
-🔢 NumPy            ███████░░░ 70%
-🐼 Pandas           █████░░░░░ 50%
-📊 Matplotlib       ██████░░░░ 55%
-🌊 Seaborn          ████░░░░░░ 40%
-🤖 Machine Learning ░░░░░░░░░░ Coming Soon....
 ```
 
 ---
