@@ -57,31 +57,6 @@
 
 ---
 
-
-```
-
----
-
-#  <img src="https://cdn3.emoji.gg/emojis/380513-minecraftclock.gif" width="30" alt="wave"> My Repositories
-
-⭐ Python Learning
-
-⭐ C-Language-Learn
-
-⭐ NumPy
-
-⭐ Pandas
-
-⭐ Matplotlib
-
-⭐ Windows Terminal Commands
-
-⭐ Assignments
-
-⭐SeaBorn
-
-...and many more to come 🚀
-
 ---
 
 #  <img src="https://cdn3.emoji.gg/emojis/9214-allay.gif" width="30" alt="wave"> GitHub Analytics
